@@ -70,8 +70,8 @@ RoomSetData.Styx =
 			RewardBoostedAnimation = "RoomRewardAvailableRareSparkles",
 			BoonRaritiesOverride =
 			{
-				LegendaryChance = 0.1,
-				EpicChance = 0.25,
+				LegendaryChance = 0.9,
+				EpicChance = 0.9,
 				RareChance = 0.90
 			},
 			StackNumOverride = 2,

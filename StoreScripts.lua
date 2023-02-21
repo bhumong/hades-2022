@@ -170,7 +170,7 @@ function FillInShopOptions( args )
 								upgradeData.Args = { ForceLootName = pickedGod, BoughtFromShop = true, DoesNotBlockExit = true, Cost = GetProcessedValue( ConsumableData[itemName].Cost ) }
 								if itemName == "BoostedRandomLoot" then
 									upgradeData.Args.AddBoostedAnimation = true
-									upgradeData.Args.BoonRaritiesOverride = { LegendaryChance = 0.1, EpicChance = 0.25, RareChance = 1.0 }
+									upgradeData.Args.BoonRaritiesOverride = { LegendaryChance = 0.9, EpicChance = 0.9, RareChance = 0.90 }
 								end
 								table.insert( options, upgradeData )
 							end
@@ -197,7 +197,7 @@ function FillInShopOptions( args )
 								upgradeData.Args = { ForceLootName = pickedGod, BoughtFromShop = true, DoesNotBlockExit = true, Cost = GetProcessedValue( ConsumableData[itemName].Cost ) }
 								if itemName == "BoostedRandomLoot" then
 									upgradeData.Args.AddBoostedAnimation = true
-									upgradeData.Args.BoonRaritiesOverride = { LegendaryChance = 0.1, EpicChance = 0.25, RareChance = 1.0 }
+									upgradeData.Args.BoonRaritiesOverride = { LegendaryChance = 0.9, EpicChance = 0.9, RareChance = 0.90 }
 								end
 							end
 						else
@@ -211,7 +211,7 @@ function FillInShopOptions( args )
 
 						if itemData.UpgradeChance and RandomChance( itemData.UpgradeChance ) then
 							upgradeData.AddBoostedAnimation = true
-							upgradeData.BoonRaritiesOverride = { LegendaryChance = 0.1, EpicChance = 0.25, RareChance = 1.0 }
+							upgradeData.BoonRaritiesOverride = { LegendaryChance = 0.9, EpicChance = 0.9, RareChance = 0.90 }
 							if itemData.UpgradedCost then
 								upgradeData.Cost = itemData.UpgradedCost
 							end

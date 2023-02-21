@@ -823,7 +823,7 @@ RoomSetData.Tartarus =
 			[40001] = 0.9,
 		},
 
-		BoonRaritiesOverride = { LegendaryChance = 0.1, EpicChance = 0.25, RareChance = 1.0 },
+		BoonRaritiesOverride = { LegendaryChance = 0.9, EpicChance = 0.9, RareChance = 0.90 },
 		SecretSpawnChance = 0.0,
 
 		ThreadedEvents =

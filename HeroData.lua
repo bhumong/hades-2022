@@ -3,7 +3,7 @@ HeroData =
 	DefaultHero =
 	{
 		DefaultWeapon = "SwordWeapon",
-		MaxHealth = 50,
+		MaxHealth = 150,
 		MaxHealthMultiplier = 1,
 		LastStands = {},
 		UnusedWeaponThreshold = 3,
@@ -136,7 +136,7 @@ HeroData =
 			--{ ScreenPreWait = 2.45, LeftFraction = 0.12, Duration = 3 },
 		},
 
-		EnemyMoneyDropBaseValue = 1.0,
+		EnemyMoneyDropBaseValue = 10.0,
 
 		Weapons =
 		{
@@ -151,17 +151,17 @@ HeroData =
 				RequiredMinCompletedRuns = 2
 			},
 			ForceCommon = false,
-			RareChance = 0.10,
-			EpicChance = 0.05,
-			LegendaryChance = 0.12,
+			RareChance = 0.5,
+			EpicChance = 0.3,
+			LegendaryChance = 0.1,
 			ReplaceChance = 0.1,
 		},
 		HermesData =
 		{
 			ForceCommon = false,
-			RareChance = 0.06,
-			EpicChance = 0.03,
-			LegendaryChance = 0.01,
+			RareChance = 0.2,
+			EpicChance = 0.7,
+			LegendaryChance = 0.1,
 		},
 		StackData =
 		{

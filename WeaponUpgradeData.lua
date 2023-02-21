@@ -15,7 +15,7 @@
 			Image = "Codex_Portrait_Sword"
 		},
 		{
-			Costs = { 1, 2, 3, 4, 5 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			--TraitName = "SwordAmmoWaveTrait"
 			TraitName = "SwordCriticalParryTrait",
@@ -26,7 +26,7 @@
 			Image = "Codex_Portrait_SwordAlt01"
 		},
 		{
-			Costs = { 2, 2, 3, 4, 5 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			TraitName = "DislodgeAmmoTrait",
 			EquippedKitAnimation = "WeaponSwordAlt02FloatingIdleOff",
@@ -36,7 +36,7 @@
 			Image = "Codex_Portrait_SwordAlt02"
 		},
 		{
-			Costs = { 3, 3, 3, 3, 3 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			GameStateRequirements =
 			{
@@ -62,7 +62,7 @@
 			Image = "Codex_Portrait_Spear"
 		},
 		{
-			Costs = { 1, 2, 3, 4, 5 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			TraitName = "SpearTeleportTrait",
 			UnequipFunctionName = "RemoveSpearTeleport",
@@ -73,7 +73,7 @@
 			Image = "Codex_Portrait_SpearAlt01"
 		},
 		{
-			Costs = { 2, 2, 3, 4, 5 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			TraitName = "SpearWeaveTrait",
 			UnequipFunctionName = "RemoveSpearWeave",
@@ -84,7 +84,7 @@
 			Image = "Codex_Portrait_SpearAlt02"
 		},
 		{
-			Costs = { 3, 3, 3, 3, 3 },
+			Costs = { 1, 1, 1, 1, 1 },
 			TraitName = "SpearSpinTravel",
 			MaxUpgradeLevel = 5,
 			GameStateRequirements =
@@ -112,7 +112,7 @@
 			Image = "Codex_Portrait_Gun"
 		},
 		{
-			Costs = { 1, 2, 3, 4, 5 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			TraitName = "GunGrenadeSelfEmpowerTrait",
 			EquippedKitAnimation = "WeaponGunAlt02FloatingIdleOff",
@@ -122,7 +122,7 @@
 			Image = "Codex_Portrait_GunAlt02"
 		},
 		{
-			Costs = { 2, 2, 3, 4, 5 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			TraitName = "GunManualReloadTrait",
 			UnequipFunctionName = "RemoveManualReloadBonus",
@@ -133,7 +133,7 @@
 			Image = "Codex_Portrait_GunAlt01"
 		},
 		{
-			Costs = { 3, 3, 3, 3, 3 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			GameStateRequirements =
 			{
@@ -159,7 +159,7 @@
 			Image = "Codex_Portrait_Bow"
 		},
 		{
-			Costs = { 1, 2, 3, 4, 5 },
+			Costs = { 0, 0, 0, 0, 0 },
 			MaxUpgradeLevel = 5,
 			TraitName = "BowMarkHomingTrait",
 			EquippedKitAnimation = "WeaponBowAlt01FloatingIdleOff",
@@ -170,7 +170,7 @@
 			MaxedTraitDescription = "BowMarkHomingTrait_Max"
 		},
 		{
-			Costs = { 2, 2, 3, 4, 5 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			TraitName = "BowLoadAmmoTrait",
 			UnequipFunctionName = "RemoveAmmoLoad",
@@ -181,7 +181,7 @@
 			Image = "Codex_Portrait_BowAlt02"
 		},
 		{
-			Costs = { 3, 3, 3, 3, 3 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			GameStateRequirements =
 			{
@@ -206,7 +206,7 @@
 			Image = "Codex_Portrait_Shield"
 		},
 		{
-			Costs = { 1, 2, 3, 4, 5 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			TraitName = "ShieldRushBonusProjectileTrait",
 			EquippedKitAnimation = "WeaponShieldAlt01FloatingIdleOff",
@@ -216,7 +216,7 @@
 			Image = "Codex_Portrait_ShieldAlt01"
 		},
 		{
-			Costs = { 2, 2, 3, 4, 5 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			TraitName = "ShieldTwoShieldTrait",
 			EquippedKitAnimation = "WeaponShieldAlt02FloatingIdleOff",
@@ -226,7 +226,7 @@
 			Image = "Codex_Portrait_ShieldAlt02"
 		},
 		{
-			Costs = { 3, 3, 3, 3, 3 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			GameStateRequirements =
 			{
@@ -254,7 +254,7 @@
 			Image = "Codex_Portrait_Fist"
 		},
 		{
-			Costs = { 1, 2, 3, 4, 5 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			TraitName = "FistVacuumTrait",
 			EquippedKitAnimation = "WeaponFistsAlt02FloatingIdleOff",
@@ -265,7 +265,7 @@
 			-- MaxedTraitDescription = "FistWeaveTrait_Max"
 		},
 		{
-			Costs = { 2, 2, 3, 4, 5 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			TraitName = "FistWeaveTrait",
 			EquippedKitAnimation = "WeaponFistsAlt01FloatingIdleOff",
@@ -277,7 +277,7 @@
 			-- MaxedTraitDescription = "FistWeaveTrait_Max"
 		},
 		{
-			Costs = { 3, 3, 3, 3, 3 },
+			Costs = { 1, 1, 1, 1, 1 },
 			MaxUpgradeLevel = 5,
 			GameStateRequirements =
 			{

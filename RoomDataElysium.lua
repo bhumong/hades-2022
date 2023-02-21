@@ -845,7 +845,7 @@ RoomSetData.Elysium =
 
 		ForcedRewardStore = "RunProgress",
 		EligibleRewards = { "Boon" },
-		BoonRaritiesOverride = { LegendaryChance = 0.1, EpicChance = 0.25, RareChance = 0.90 },
+		BoonRaritiesOverride = { LegendaryChance = 0.9, EpicChance = 0.9, RareChance = 0.90 },
 
 		ResetBinksOnEnter = true,
 		ResetBinksOnExit = true,
@@ -1012,7 +1012,7 @@ RoomSetData.Elysium =
 
 		ForcedRewardStore = "RunProgress",
 		EligibleRewards = { "Boon" },
-		BoonRaritiesOverride = { LegendaryChance = 0.1, EpicChance = 0.25, RareChance = 0.90 },
+		BoonRaritiesOverride = { LegendaryChance = 0.9, EpicChance = 0.9, RareChance = 0.90 },
 
 		MaxCreationsThisRun = 1,
 		ForceAtBiomeDepthMin = 4,
@@ -1078,7 +1078,7 @@ RoomSetData.Elysium =
 
 		ForcedRewardStore = "RunProgress",
 		EligibleRewards = { "Boon" },
-		BoonRaritiesOverride = { LegendaryChance = 0.1, EpicChance = 0.25, RareChance = 0.90 },
+		BoonRaritiesOverride = { LegendaryChance = 0.9, EpicChance = 0.9, RareChance = 0.90 },
 
 		MaxCreationsThisRun = 1,
 		ForceAtBiomeDepthMin = 4,
